@@ -1,0 +1,7 @@
+2026-12-14 19:58:26,890 | INFO | Server started on 0.0.0.0:5000
+2026-12-14 19:59:05,298 | INFO | Accepted connection from ('127.0.0.1', 60127)
+2026-12-14 19:59:05,300 | INFO | Client connected: ('127.0.0.1', 60127)
+2026-12-14 19:59:40,516 | INFO | Login: Ahmed from ('127.0.0.1', 60127)
+2026-12-14 19:59:52,912 | INFO | LIST_FILES by Ahmed
+2026-12-14 19:59:58,251 | INFO | Logout: Ahmed
+2026-12-14 19:59:58,251 | INFO | Disconnected: ('127.0.0.1', 60127) (user=Ahmed)

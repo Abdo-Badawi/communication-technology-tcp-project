@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+downloads/*
+!downloads/.gitkeep
+server_files/*
+!server_files/.gitkeep
